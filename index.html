@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WW2 German Tanks</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #2e2e2e;
+            background-image: url('background.jpg');
+            background-size: cover;
+            background-position: center;
+            color: #e0e0e0;
+        }
+        header {
+            background-color: rgba(31, 31, 31, 0.95);
+            color: #f0f0f0;
+            text-align: center;
+            padding: 1rem;
+            border-bottom: 3px solid #555;
+        }
+        main {
+            padding: 1rem;
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 1rem;
+        }
+        .tank {
+            background-color: rgba(58, 58, 58, 0.9);
+            padding: 1rem;
+            border-radius: 10px;
+            border: 2px solid #555;
+            box-shadow: 0 0 5px rgba(0,0,0,0.5);
+        }
+        .tank img {
+            width: 100%;
+            border-radius: 10px;
+            border: 2px solid #777;
+        }
+        .tank h2 {
+            margin-top: 0.5rem;
+            color: #ffffff;
+        }
+        .tank p {
+            color: #cccccc;
+        }
+        @media (min-width: 700px) {
+            main {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+        footer {
+            text-align: center;
+            padding: 1rem;
+            background-color: rgba(31, 31, 31, 0.95);
+            color: #ccc;
+            margin-top: 2rem;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <img src="Balkenkreuz.svg.png" alt="Balkenkreuz Emblem" width="90">
+        <h1>WW2 German Tanks List</h1>
+        <p>From Light Reconnaissance to Heavy Behemoths</p>
+    </header>
+
+             <h1>LIGHT</h1>
+    <main>
+        <div class="tank">
+            <img src="D._600,_Kfz._13.png" alt="Kfz. 13">
+            <h2>Kfz. 13</h2>
+            <p>A light armored car used mainly for reconnaissance in the early stages of the war.</p>
+        </div>
+
+        <div class="tank">
+            <img src="https://static.wikia.nocookie.net/world-war-2/images/c/c8/Panzer_I_Ausf._A.png/revision/latest?cb=20120402003224" alt="Panzer I">
+            <h2>Panzer I</h2>
+            <p>Germany's first mass-produced tank, armed with only machine guns, used for training and light combat.</p>
+        </div>
+
+        <div class="tank">
+            <img src="https://static.wikia.nocookie.net/firearmcentral/images/7/7e/Panzerkampfwagen_I_Ausf_A.jpg/revision/latest?cb=20170608144126" alt="Panzer I Ausf A">
+            <h2>Panzer I Ausf A</h2>
+            <p>An upgraded variant of the Panzer I, used in the Spanish Civil War and early WW2 campaigns.</p>
+        </div>
+
+        <div class="tank">
+            <img src="https://static.wikia.nocookie.net/firearmcentral/images/5/50/Panzerkampfwagen_II_Ausf_G.jpg/revision/latest?cb=20170620055107" alt="Panzer II">
+            <h2>Panzer II</h2>
+            <p>A light tank armed with a 20mm cannon, used extensively in early campaigns.</p>
+        </div>
+
+        <div class="tank">
+            <img src="https://static.wikia.nocookie.net/firearmcentral/images/0/0f/Marder_III_Ausf_H.jpg/revision/latest?cb=20160309152018" alt="Panzer 38(t)">
+            <h2>Panzer 38(t)</h2>
+            <p>Originally a Czech design, adopted by Germany for use as a reliable light/medium tank.</p>
+        </div>
+    </main>
+
+    <h1>MEDIUM</h1>
+    <main>
+        <div class="tank">
+            <img src="https://static.wikia.nocookie.net/firearmcentral/images/9/91/Panzerkampfwagen_III_Ausf_A.jpg/revision/latest?cb=20160729121517" alt="Panzer III">
+            <h2>Panzer III</h2>
+            <p>Medium tank that formed the backbone of early German armored forces.</p>
+        </div>
+
+        <div class="tank">
+            <img src="Panzerkampfwagen_IV_Ausf_G.jpg" alt="Panzer IV">
+            <h2>Panzer IV</h2>
+            <p>The most widely produced German tank, adaptable for multiple roles.</p>
+        </div>
+
+        <div class="tank">
+            <img src="https://warhistory.org/media/2024/12/swdeedcdew.jpg" alt="Panther">
+            <h2>Panther</h2>
+            <p>Highly effective medium tank with excellent firepower, armor, and mobility.</p>
+        </div>
+    </main>
+
+    <h1>HEAVY</h1>
+    <main>
+        <div class="tank">
+            <img src="https://static.wikia.nocookie.net/firearmcentral/images/6/65/Tiger_H1_img1.jpg/revision/latest?cb=20221118081749" alt="Tiger I">
+            <h2>Tiger I</h2>
+            <p>Fearsome heavy tank armed with an 88mm gun and thick armor.</p>
+        </div>
+
+        <div class="tank">
+            <img src="https://historythroughgaming.wordpress.com/wp-content/uploads/2014/10/wwii-king-tiger.jpg" alt="Tiger II">
+            <h2>Tiger II (Königstiger)</h2>
+            <p>Also known as the King Tiger, combining heavy armor with the deadly 88mm KwK 43 gun.</p>
+        </div>
+
+        <div class="tank">
+            <img src="https://static.wikia.nocookie.net/firearmcentral/images/0/0a/StuG_III_G_img1.jpg/revision/latest?cb=20200407180816" alt="StuG III">
+            <h2>StuG III</h2>
+            <p>Versatile assault gun and tank destroyer based on the Panzer III chassis.</p>
+        </div>
+
+        <div class="tank">
+            <img src="images (27).png" alt="Jagdpanther">
+            <h2>Jagdpanther</h2>
+            <p>Tank destroyer combining Panther mobility with an 88mm gun.</p>
+        </div>
+
+        <div class="tank">
+            <img src="https://static.wikia.nocookie.net/firearmcentral/images/0/05/Panzerj%C3%A4ger_Tiger_%28P%29_Ferdinand.jpg/revision/latest?cb=20151227131430" alt="Elefant">
+            <h2>Elefant (Ferdinand)</h2>
+            <p>Heavy tank destroyer with exceptional range and firepower, though mechanically unreliable.</p>
+        </div>
+
+        <div class="tank">
+            <img src="https://static.wikia.nocookie.net/firearmcentral/images/e/ec/JagdtigerP.jpg/revision/latest?cb=20160728094047" alt="Jagdtiger">
+            <h2>Jagdtiger</h2>
+            <p>The heaviest tank destroyer of WW2, mounting a 128mm gun.</p>
+        </div>
+
+        <div class="tank">
+            <img src="https://static.wikia.nocookie.net/firearmcentral/images/3/3d/Sturmtiger.jpg/revision/latest?cb=20160322063436" alt="Sturmtiger">
+            <h2>Sturmtiger</h2>
+            <p>Heavy assault gun armed with a massive 380mm rocket mortar.</p>
+        </div>
+    </main>
+
+    <h1>SUPER HEAVY</h1>
+    <main>
+        <div class="tank">
+            <img src="https://static.wikia.nocookie.net/firearmcentral/images/9/98/Maus.jpg/revision/latest?cb=20160316025340" alt="Maus">
+            <h2>Maus</h2>
+            <p>Super-heavy tank, the heaviest fully enclosed armored fighting vehicle ever built.</p>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Dominican School of Pilar, Inc. All rights reserved.</p>
+    </footer>
+</body>
+</html>
